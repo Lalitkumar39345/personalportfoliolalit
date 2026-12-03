@@ -1,57 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="viewport" content="width=device-width, initial-scale=1.0">
-        <title> Lalit kumar web devloper</title>
-        <link rel="stylesheet" href="css/style.css">
 
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Lalit kumar web devloper</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .experience {
+            margin-top: 32px;
+            padding: 16px 0;
+        }
 
-    </head>
-    <body>
-        <div class="container">
+        .experience h2 {
+            margin-bottom: 12px;
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .experience-header h3 {
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        .experience-location {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .experience-list {
+            margin: 8px 0 0 20px;
+            padding: 0;
+            line-height: 1.5;
+        }
+
+        .experience-list li {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
         <div class="sidebar sidebarGo">
-            
+
             <nav>
                 <ul>
                     <li><a href="/"> Home </a></li>
                     <li><a href="/My Intro.html"> My Intro </a></li>
                     <li><a href="/Services.html">Services </a></li>
                     <li><a href="/Blog.html">Blog </a></li>
-                    <li><a href="/Contact.html" >Contact Me </a></li>
+                    <li><a href="/Contact.html">Contact Me </a></li>
                 </ul>
             </nav>
         </div>
         <div class="main">
             <div class=" hamburger">
-                <img class= "ham" src="img/ham.png" alt="" width="23px" >
-                <img class= "cross" src="img/cross.png" alt="" width="23px" >
+                <img class="ham" src="img/ham.png" alt="" width="23px">
+                <img class="cross" src="img/cross.png" alt="" width="23px">
             </div>
-             
-            <div class="infocontainer">
-                  <div class="devinfo">
-                       <div class="Hello "> Hi I am </div>
-                       <div class="name ">Lalit kumar</div>
-                       <div class="about">Developer , Enterpreneur, Dancer</div>
-                       <div class="moreabout ">I am a software developer. and  I live in uttarakhand. and I love to visit New Delhi to buy some gifts.</div>
-                       <div class=" buttons">
-                           <a href="/cv.text" target="_blank">
-                           <button class="btn">Download CV</button></a>
-                           <a href="/Contact.html" ><button class="btn">Contact Me</button></a>
 
-                       </div>
-                   </div>
-                <div class="devpic" ><img src="img/dev.png  " alt="Pradeep">
+            <div class="infocontainer">
+                <div class="devinfo">
+                    <div class="Hello "> Hi I am </div>
+                    <div class="name ">Lalit kumar</div>
+                    <div class="about">Developer , Enterpreneur, Dancer</div>
+                    <div class="moreabout ">I am a software developer. and I live in uttarakhand. and I love to visit
+                        New Delhi to buy some gifts.</div>
+                    <div class=" buttons">
+                        <a href="/cv.text" target="_blank">
+                            <button class="btn">Download CV</button></a>
+                        <a href="/Contact.html"><button class="btn">Contact Me</button></a>
+
+                    </div>
+                </div>
+                <div class="devpic"><img src="img/dev.png  " alt="Pradeep">
                 </div>
 
             </div>
-            
+
+            <div class="experience">
+                <h2>Experience</h2>
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3>Full-Stack Developer (Office Management System)</h3>
+                        <span class="experience-location">Rudrapur</span>
+                    </div>
+                    <ul class="experience-list">
+                        <li>Architected and developed a full-stack Office Management System (OMS) using React,
+                            TypeScript, Tailwind CSS, Node.js, Express, and MySQL with JWT-based Role-Based Access
+                            Control for Admin, Manager, and Employee portals.</li>
+                        <li>Engineered a WebSocket live camera streaming service (<code>/ws/camera</code>) using
+                            <code>ws</code> with JWT authentication and heartbeat cleanup, enabling real-time monitoring
+                            on employee punch-in for Admins and Managers.</li>
+                        <li>Modeled an 11-table relational MySQL schema and RESTful APIs covering attendance tracking,
+                            leave approvals, task management, confidential client/project isolation, internal messaging,
+                            and role-targeted announcements.</li>
+                    </ul>
+                </div>
+            </div>
 
         </div>
     </div>
     <script src="script.js"></script>
 
-    </body>
+</body>
 
 
 </html>
